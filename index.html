@@ -35,8 +35,8 @@
 #home .btn span{font-size:19px;margin-left:12px}#home .btn{padding:11px 22px}.actions{gap:24px}
 .portrait{width:84%;max-width:374px}.portrait img{border-radius:50% 50% 5px 5px;aspect-ratio: .84}
 .portrait:before{inset:-3% -4% 3% 4%;border-radius:50% 50% 6px 6px;border:1.5px solid #b57046}
-.sprig{position:absolute;left:-19%;bottom:-6%;width:42%;transform:rotate(-9deg);filter:drop-shadow(0 1px 0 #faf7ef);transform-origin:bottom right;transition:transform .6s}
-.portrait{pointer-events:auto}.portrait:hover .sprig{transform:rotate(-15deg)}
+
+
 .high em:after,.case .copy a:after{content:' ↗';font:17px Arial;display:inline-block;margin-left:10px;transition:transform .25s}
 .high a:hover em:after,.case:hover .copy a:after{transform:translate(3px,-3px)}
 .high{padding:31px 0}.high a{padding:0 6%}.high a:last-child{padding-right:0}
@@ -51,9 +51,9 @@
 #datafest img{height:auto}#datafest{scroll-margin-top:12px}
 @media(max-width:1080px){#projects .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.high a{font-size:14px}.high em{font-size:21px}}
 @media(max-width:950px){.links{color:#faf7ef}.links .active,.links a:hover{color:#f3c794}.links>a:last-child{border:1px solid #f3c794}.actions{gap:14px}}
-@media(max-width:750px){#home .intro{grid-template-columns:1fr;gap:24px;padding:32px 0 38px}.portrait{width:168px}.portrait img,.portrait:before{border-radius:50%;aspect-ratio:1}.portrait:before{aspect-ratio:auto}.sprig{left:-9%;bottom:0;width:38%}#home h1{font-size:min(12.7vw,78px)}#home .intro p{margin:14px 0 20px;font-size:16px}#home .focus{font-size:15px;margin-top:10px}.high{padding:10px 0}.high a,.high a:first-child{padding:15px 0}.high em{margin:0}.high em:after{float:right}#projects .cards{grid-template-columns:1fr}.projectHead label{width:100%}#home .actions{gap:16px}#home .actions a{font-size:14px}#home .btn{padding:10px 15px}.case .copy{padding:20px}#home .intro .label{font-size:22px}}
+@media(max-width:750px){#home .intro{grid-template-columns:1fr;gap:24px;padding:32px 0 38px}.portrait{width:168px}.portrait img,.portrait:before{border-radius:50%;aspect-ratio:1}.portrait:before{aspect-ratio:auto}#home h1{font-size:min(12.7vw,78px)}#home .intro p{margin:14px 0 20px;font-size:16px}#home .focus{font-size:15px;margin-top:10px}.high{padding:10px 0}.high a,.high a:first-child{padding:15px 0}.high em{margin:0}.high em:after{float:right}#projects .cards{grid-template-columns:1fr}.projectHead label{width:100%}#home .actions{gap:16px}#home .actions a{font-size:14px}#home .btn{padding:10px 15px}.case .copy{padding:20px}#home .intro .label{font-size:22px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@media(min-width:751px) and (max-width:1150px){.sprig{width:34%;left:-9%}#home .intro p{max-width:95%}}
+@media(min-width:751px) and (max-width:1150px){#home .intro p{max-width:95%}}
 @media(max-width:750px){#home .focus{font-size:clamp(13px,3.55vw,17px);text-wrap:balance}#home .intro p{max-width:none}.actions{row-gap:8px}}
 #home h1 em{margin-left:.055em}
 </style>
@@ -61,7 +61,7 @@
 <main><div class="hero" id="home"><section class="intro"><div class="hello"><div class="label">Hi, I’m</div><h1>Rahel <em>Shibeshi</em><i>.</i></h1><div class="focus">Accounting · Data Analytics · Captive Insurance</div>
 <p>I work in captive insurance at Aon. Before that, I helped a team at John Deere turn two days of financial checks into a few seconds. I love figuring out which part of someone’s day I can give back.</p>
 <div class="actions"><a class="btn primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="inlink" href="https://www.linkedin.com/in/rahelshibeshi/" target="_blank" rel="noopener">Connect on LinkedIn</a></div></div>
-<div class="portrait"><img src="rahel.jpg" alt="Rahel Shibeshi" width="683" height="1024"><svg class="sprig" aria-hidden="true" viewBox="0 0 160 240" fill="#285d55" stroke="#285d55" stroke-width="2"><path fill="none" stroke-width="3" d="M136 229Q43 182 37 40M68 155Q87 102 113 88M53 122Q27 112 10 82M101 205Q91 173 112 149"/><path d="M38 62Q13 39 35 7Q49 36 38 62M44 93Q41 53 81 32Q76 70 44 93M39 112Q3 106 4 66Q30 81 39 112M83 120Q84 77 131 72Q124 99 83 120M70 154Q89 119 126 129Q101 155 70 154M82 183Q29 180 13 135Q57 145 82 183M100 186Q90 146 133 140Q130 168 100 186M114 212Q117 179 154 177Q150 203 114 212"/><path d="M40 55L35 26M46 87L71 48M85 115L114 87M75 179L31 149M97 184L119 151M36 108L12 82M75 151L109 136M116 210L141 188" stroke="#faf7ef" fill="none" stroke-width="1.4"/><g fill="#bc633f" stroke="none"><circle cx="74" cy="89" r="6"/><circle cx="65" cy="103" r="4"/><circle cx="44" cy="191" r="6"/></g></svg></div></section></div>
+<div class="portrait"><img src="rahel.jpg" alt="Rahel Shibeshi" width="683" height="1024"></div></section></div>
 <div class="dark"><section class="high" aria-label="Career highlights"><a href="#automation"><em>Two days to seconds</em>John Deere · Process automation</a><a href="#braven"><em>First place</em>BravenX · Team capstone</a><a href="#datafest"><em>Best Insight</em>ASA DataFest · Healthcare analytics</a></section></div>
 <section class="row" id="about"><div><div class="label">About</div><h2>How I work</h2></div><div><p class="lead">I love the moment a teammate asks, “Wait, why did that number change?” Figuring it out together is my favorite part of working with financial data.</p><p>At Augustana College, I paired accounting with data analytics. At John Deere, I put those interests to work automating checks and building reports. In captive insurance, I’m especially interested in how claims and premiums shape a company’s understanding of risk.</p><p>I’m also drawn to healthcare data. At <a href="#datafest">DataFest</a>, my team studied how patients move through a health system. In a separate <a href="#healthcare">spending project</a>, I looked at where U.S. healthcare dollars go.</p></div></section><section id="experience" class="row"><div><div class="label">Career</div><h2>Experience</h2></div><div>
 <article><h3>Aon</h3>Account Manager</article>
